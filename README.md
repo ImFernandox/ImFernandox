@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hola, soy Fernando Zetina
 
-<!--
-**ImFernandox/ImFernandox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Cybersecurity Apprentice  
+📍 Toluca, México  
 
-Here are some ideas to get you started:
+## 🧠 Actualmente aprendiendo
+- Técnico Superior Universitario en Seguridad Informática
+- Cisco Cyber Security Junior Analyst
+- Redes y Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills en desarrollo
+- Networking
+- Linux
+
+## 📂 Proyectos
+......................................................
+
+## 🚀 Objetivo
+Conseguir mi primer trabajo en ciberseguridad / IT
